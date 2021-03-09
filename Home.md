@@ -1,3 +1,1 @@
-Welcome to the Invaders wiki!
-
-Testing!
+# Welcome to the Invaders wiki!
